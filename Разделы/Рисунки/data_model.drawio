@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="data-model" name="Логическая модель данных">
+    <mxGraphModel grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="document" parent="1" value="Документ" vertex="1" style="swimlane;fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;container=1;collapsible=0;rounded=0;swimlaneLine=1;swimlaneFillColor=#ffffff;horizontal=1;startSize=36;fontStyle=1;">
+          <mxGeometry x="0.0" y="5.0" width="185" height="151" as="geometry" />
+        </mxCell>
+        <mxCell id="document-document_id-key" parent="document" value="PK" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=14;fillColor=none;strokeColor=none;fontStyle=1;">
+          <mxGeometry x="3.0" y="36.0" width="40" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="document-document_id" parent="document" value="document_id" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="36.0" width="136" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="document-title" parent="document" value="title" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="63.0" width="136" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="document-designation" parent="document" value="designation" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="90.0" width="136" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="document-document_type" parent="document" value="document_type" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="117.0" width="136" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="account" parent="1" value="Учетная запись" vertex="1" style="swimlane;fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;container=1;collapsible=0;rounded=0;swimlaneLine=1;swimlaneFillColor=#ffffff;horizontal=1;startSize=36;fontStyle=1;">
+          <mxGeometry x="0.0" y="193.0" width="185" height="151" as="geometry" />
+        </mxCell>
+        <mxCell id="account-user_id-key" parent="account" value="PK" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=14;fillColor=none;strokeColor=none;fontStyle=1;">
+          <mxGeometry x="3.0" y="36.0" width="40" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="account-user_id" parent="account" value="user_id" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="36.0" width="136" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="account-login" parent="account" value="login" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="63.0" width="136" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="account-password_hash" parent="account" value="password_hash" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="90.0" width="136" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="account-role" parent="account" value="role" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="117.0" width="136" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision" parent="1" value="Редакция" vertex="1" style="swimlane;fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;container=1;collapsible=0;rounded=0;swimlaneLine=1;swimlaneFillColor=#ffffff;horizontal=1;startSize=36;fontStyle=1;">
+          <mxGeometry x="275.0" y="34.0" width="218" height="286" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-revision_id-key" parent="revision" value="PK" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=14;fillColor=none;strokeColor=none;fontStyle=1;">
+          <mxGeometry x="3.0" y="36.0" width="40" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-revision_id" parent="revision" value="revision_id" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="36.0" width="169" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-document_id-key" parent="revision" value="FK" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=14;fillColor=none;strokeColor=none;fontStyle=1;">
+          <mxGeometry x="3.0" y="63.0" width="40" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-document_id" parent="revision" value="document_id" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="63.0" width="169" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-uploaded_by-key" parent="revision" value="FK" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=14;fillColor=none;strokeColor=none;fontStyle=1;">
+          <mxGeometry x="3.0" y="90.0" width="40" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-uploaded_by" parent="revision" value="uploaded_by" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="90.0" width="169" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-revision_label" parent="revision" value="revision_label" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="117.0" width="169" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-source_reference" parent="revision" value="source_reference" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="144.0" width="169" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-file_reference" parent="revision" value="file_reference" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="171.0" width="169" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-normative_status" parent="revision" value="normative_status" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="198.0" width="169" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-processing_status" parent="revision" value="processing_status" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="225.0" width="169" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="revision-search_enabled" parent="revision" value="search_enabled" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="252.0" width="169" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="fragment" parent="1" value="Фрагмент" vertex="1" style="swimlane;fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;container=1;collapsible=0;rounded=0;swimlaneLine=1;swimlaneFillColor=#ffffff;horizontal=1;startSize=36;fontStyle=1;">
+          <mxGeometry x="587.0" y="7.0" width="177" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="fragment-fragment_id-key" parent="fragment" value="PK" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=14;fillColor=none;strokeColor=none;fontStyle=1;">
+          <mxGeometry x="3.0" y="36.0" width="40" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="fragment-fragment_id" parent="fragment" value="fragment_id" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="36.0" width="128" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="fragment-revision_id-key" parent="fragment" value="FK" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=14;fillColor=none;strokeColor=none;fontStyle=1;">
+          <mxGeometry x="3.0" y="63.0" width="40" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="fragment-revision_id" parent="fragment" value="revision_id" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="63.0" width="128" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="fragment-page_number" parent="fragment" value="page_number" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="90.0" width="128" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="fragment-section_ref" parent="fragment" value="section_ref" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="117.0" width="128" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="fragment-text_content" parent="fragment" value="text_content" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=16;fillColor=none;strokeColor=none;align=left;">
+          <mxGeometry x="46.0" y="144.0" width="128" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="document-revision" parent="1" value="" edge="1" source="document" target="revision" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=15;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.3278145695;exitPerimeter=0;entryX=0;entryY=0.2674825175;entryPerimeter=0;startArrow=ERmandOne;startFill=0;startSize=12;endArrow=ERoneToMany;endFill=0;endSize=12;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="224" y="54.5" />
+              <mxPoint x="224" y="110.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="account-revision" parent="1" value="загрузил" edge="1" source="account" target="revision" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=15;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.3278145695;exitPerimeter=0;entryX=0;entryY=0.3618881119;entryPerimeter=0;startArrow=ERmandOne;startFill=0;startSize=12;endArrow=ERzeroToMany;endFill=0;endSize=12;">
+          <mxGeometry relative="1" x="0.078462" as="geometry">
+            <Array as="points">
+              <mxPoint x="224" y="242.5" />
+              <mxPoint x="224" y="137.5" />
+            </Array>
+            <mxPoint x="-42" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="revision-fragment" parent="1" value="" edge="1" source="revision" target="fragment" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=15;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.1730769231;exitPerimeter=0;entryX=0;entryY=0.4297752809;entryPerimeter=0;startArrow=ERmandOne;startFill=0;startSize=12;endArrow=ERzeroToMany;endFill=0;endSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

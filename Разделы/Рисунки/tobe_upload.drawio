@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="tobe-upload" name="Подготовка документов">
+    <mxGraphModel grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pool" parent="1" value="Подготовка документов" vertex="1" style="swimlane;fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;container=1;collapsible=0;rounded=0;swimlaneLine=1;swimlaneFillColor=#ffffff;horizontal=1;startSize=40;fontStyle=1;">
+          <mxGeometry x="0.0" y="0.0" width="1260" height="712" as="geometry" />
+        </mxCell>
+        <mxCell id="human" parent="pool" value="Администратор" vertex="1" style="swimlane;fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;container=1;collapsible=0;rounded=0;swimlaneLine=1;swimlaneFillColor=#ffffff;horizontal=0;startSize=46;fontStyle=1;fontSize=15;">
+          <mxGeometry x="0.0" y="40.0" width="1260" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="app" parent="pool" value="Веб-приложение" vertex="1" style="swimlane;fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;container=1;collapsible=0;rounded=0;swimlaneLine=1;swimlaneFillColor=#ffffff;horizontal=0;startSize=46;fontStyle=1;">
+          <mxGeometry x="0.0" y="196.0" width="1260" height="516" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="human" value="" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.event;perimeter=ellipsePerimeter;aspect=fixed;symbol=general;outlineConnect=0;verticalLabelPosition=bottom;align=center;verticalAlign=top;spacingTop=4;outline=standard;">
+          <mxGeometry x="84.5" y="59.5" width="31" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="choose" parent="human" value="Выбрать файл&#10;и указать реквизиты" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.task2;rectStyle=rounded;size=10;taskMarker=abstract;">
+          <mxGeometry x="153.0" y="37.5" width="232" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="send" parent="human" value="Отправить&#10;на обработку" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.task2;rectStyle=rounded;size=10;taskMarker=abstract;">
+          <mxGeometry x="421.0" y="37.5" width="210" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="success" parent="human" value="Документ&#10;доступен&#10;для поиска" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.event;perimeter=ellipsePerimeter;aspect=fixed;symbol=general;outlineConnect=0;verticalLabelPosition=top;align=center;verticalAlign=bottom;spacingBottom=6;outline=end;">
+          <mxGeometry x="1033.5" y="76.5" width="31" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="failure" parent="human" value="Документ&#10;не включен&#10;в поиск" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.event;perimeter=ellipsePerimeter;aspect=fixed;symbol=general;outlineConnect=0;verticalLabelPosition=top;align=center;verticalAlign=bottom;spacingBottom=6;outline=end;">
+          <mxGeometry x="1147.5" y="76.5" width="31" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="check" parent="app" value="Проверить права&#10;и формат" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.task2;rectStyle=rounded;size=10;taskMarker=abstract;">
+          <mxGeometry x="102.5" y="104.5" width="199" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="valid" parent="app" value="Проверка&#10;пройдена?" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.gateway2;perimeter=rhombusPerimeter;gwType=exclusive;outline=none;symbol=none;outlineConnect=0;verticalLabelPosition=top;align=center;verticalAlign=bottom;spacingBottom=7;">
+          <mxGeometry x="344.5" y="120.5" width="43" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="extract" parent="app" value="Извлечь текст" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.task2;rectStyle=rounded;size=10;taskMarker=abstract;">
+          <mxGeometry x="432.0" y="104.5" width="160" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="has-text" parent="app" value="Текст&#10;получен?" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.gateway2;perimeter=rhombusPerimeter;gwType=exclusive;outline=none;symbol=none;outlineConnect=0;verticalLabelPosition=top;align=center;verticalAlign=bottom;spacingBottom=7;">
+          <mxGeometry x="613.5" y="120.5" width="43" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="fragment" parent="app" value="Выделить фрагменты&#10;и связать&#10;с источником" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.task2;rectStyle=rounded;size=10;taskMarker=abstract;">
+          <mxGeometry x="706.0" y="104.5" width="232" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="index" parent="app" value="Сохранить данные&#10;и сформировать&#10;индекс" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.task2;rectStyle=rounded;size=10;taskMarker=abstract;">
+          <mxGeometry x="711.5" y="227.0" width="221" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="processed" parent="app" value="Обработка&#10;успешна?" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.gateway2;perimeter=rhombusPerimeter;gwType=exclusive;outline=none;symbol=none;outlineConnect=0;labelPosition=right;align=left;verticalAlign=middle;spacingLeft=10;">
+          <mxGeometry x="1027.5" y="245.5" width="43" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="enable" parent="app" value="Разрешить поиск&#10;по редакции" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.task2;rectStyle=rounded;size=10;taskMarker=abstract;">
+          <mxGeometry x="958.0" y="113.5" width="182" height="73" as="geometry" />
+        </mxCell>
+        <mxCell id="ready" parent="app" value="Показать&#10;готовность" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.task2;rectStyle=rounded;size=10;taskMarker=abstract;">
+          <mxGeometry x="959.0" y="10.5" width="180" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="merge" parent="app" value="" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.gateway2;perimeter=rhombusPerimeter;gwType=exclusive;outline=none;symbol=none;outlineConnect=0;verticalLabelPosition=top;align=center;verticalAlign=bottom;spacingBottom=7;">
+          <mxGeometry x="613.5" y="346.5" width="43" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="error" parent="app" value="Не включать документ&#10;в поиск и показать ошибку" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;shape=mxgraph.bpmn.task2;rectStyle=rounded;size=10;taskMarker=abstract;">
+          <mxGeometry x="727.0" y="418.5" width="310" height="71" as="geometry" />
+        </mxCell>
+        <mxCell id="start-choose" parent="human" value="" edge="1" source="start" target="choose" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="choose-send" parent="human" value="" edge="1" source="choose" target="send" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="send-check" parent="pool" value="" edge="1" source="send" target="check" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="526.0" y="222.0" />
+              <mxPoint x="202.0" y="222.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="check-valid" parent="app" value="" edge="1" source="check" target="valid" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valid-extract" parent="app" value="Да" edge="1" source="valid" target="extract" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;fontStyle=1;">
+          <mxGeometry relative="1" x="0.000000" as="geometry">
+            <mxPoint x="0" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="extract-has-text" parent="app" value="" edge="1" source="extract" target="has-text" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="has-text-fragment" parent="app" value="Да" edge="1" source="has-text" target="fragment" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;fontStyle=1;">
+          <mxGeometry relative="1" x="0.060000" as="geometry">
+            <mxPoint x="0" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fragment-index" parent="app" value="" edge="1" source="fragment" target="index" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="index-processed" parent="app" value="" edge="1" source="index" target="processed" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="processed-enable" parent="app" value="Да" edge="1" source="processed" target="enable" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;fontStyle=1;">
+          <mxGeometry relative="1" x="0.000000" as="geometry">
+            <mxPoint x="23" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="enable-ready" parent="app" value="" edge="1" source="enable" target="ready" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ready-success" parent="pool" value="" edge="1" source="ready" target="success" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="valid-merge" parent="app" value="Нет" edge="1" source="valid" target="merge" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;fontStyle=1;">
+          <mxGeometry relative="1" x="-0.511372" as="geometry">
+            <Array as="points">
+              <mxPoint x="366.0" y="368.0" />
+            </Array>
+            <mxPoint x="25" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="has-text-merge" parent="app" value="Нет" edge="1" source="has-text" target="merge" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;fontStyle=1;">
+          <mxGeometry relative="1" x="0.080000" as="geometry">
+            <mxPoint x="25" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="processed-merge" parent="app" value="Нет" edge="1" source="processed" target="merge" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=1;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;fontStyle=1;">
+          <mxGeometry relative="1" x="-0.818093" as="geometry">
+            <Array as="points">
+              <mxPoint x="1049.0" y="368.0" />
+            </Array>
+            <mxPoint x="25" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="merge-error" parent="app" value="" edge="1" source="merge" target="error" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="635.0" y="454.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="error-failure" parent="pool" value="" edge="1" source="error" target="failure" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=19;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1238.0" y="650.0" />
+              <mxPoint x="1238.0" y="132.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

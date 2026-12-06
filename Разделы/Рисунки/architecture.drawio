@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="architecture" name="Предварительная архитектура">
+    <mxGraphModel grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="local" parent="1" value="Локальная вычислительная среда" vertex="1" style="swimlane;fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;container=1;collapsible=0;rounded=0;swimlaneLine=1;swimlaneFillColor=#ffffff;horizontal=1;startSize=42;fontStyle=1;swimlaneLine=0;align=left;spacingLeft=16;">
+          <mxGeometry x="0.0" y="118.0" width="1280" height="602" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" parent="1" value="Устройство пользователя&#10;Браузер (веб-интерфейс)" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;">
+          <mxGeometry x="496.0" y="4.0" width="288" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="server" parent="local" value="Серверная часть" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;">
+          <mxGeometry x="520.0" y="58.5" width="240" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" parent="local" value="Локальная большая&#10;языковая модель" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;">
+          <mxGeometry x="999.0" y="58.5" width="240" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="storage" parent="local" value="Хранилище&#10;документов и данных" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;">
+          <mxGeometry x="523.5" y="195.5" width="233" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="vector" parent="local" value="Локальная модель&#10;векторизации" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;">
+          <mxGeometry x="523.5" y="332.5" width="233" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="index" parent="local" value="Поисковый индекс" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;">
+          <mxGeometry x="523.5" y="505.0" width="233" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="ingest" parent="local" value="Модуль обработки&#10;документов" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;">
+          <mxGeometry x="30.5" y="267.5" width="239" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="search" parent="local" value="Поисковый модуль" vertex="1" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.6;gradientColor=none;fontSize=19;">
+          <mxGeometry x="1010.5" y="267.5" width="239" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="browser-server" parent="1" value="Запросы, результаты" edge="1" source="browser" target="server" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="-0.620000" as="geometry">
+            <mxPoint x="110" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="server-llm" parent="local" value="Запрос и контекст,&#10;справочный ответ" edge="1" source="server" target="llm" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="-0.020000" as="geometry">
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="server-storage" parent="local" value="Каталог, файлы,&#10;учетные записи" edge="1" source="server" target="storage" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="-0.080000" as="geometry">
+            <mxPoint x="-87" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="server-ingest" parent="local" value="Файл, реквизиты,&#10;состояние" edge="1" source="server" target="ingest" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.1433121019;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="-0.544803" as="geometry">
+            <Array as="points">
+              <mxPoint x="314.0" y="97.0" />
+              <mxPoint x="314.0" y="290.0" />
+            </Array>
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="server-search" parent="local" value="Запрос, фрагменты" edge="1" source="server" target="search" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0.8583333333;exitY=1;exitPerimeter=0;entryX=0;entryY=0.1433121019;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="-0.306378" as="geometry">
+            <Array as="points">
+              <mxPoint x="726.0" y="173.0" />
+              <mxPoint x="951.0" y="173.0" />
+              <mxPoint x="951.0" y="290.0" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ingest-storage" parent="local" value="Документы,&#10;фрагменты" edge="1" source="ingest" target="storage" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.4171974522;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="0.512308" as="geometry">
+            <Array as="points">
+              <mxPoint x="365.0" y="333.0" />
+              <mxPoint x="365.0" y="236.0" />
+            </Array>
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="search-storage" parent="local" value="Текст,&#10;метаданные" edge="1" source="search" target="storage" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0;exitY=0.4171974522;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="0.588917" as="geometry">
+            <Array as="points">
+              <mxPoint x="910.0" y="333.0" />
+              <mxPoint x="910.0" y="236.0" />
+            </Array>
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ingest-vector" parent="local" value="Текст, векторы" edge="1" source="ingest" target="vector" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.6719745223;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="-0.020000" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="search-vector" parent="local" value="Запрос, вектор" edge="1" source="search" target="vector" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0;exitY=0.6719745223;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="-0.020000" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ingest-index" parent="local" value="Поисковые&#10;представления" edge="1" source="ingest" target="index" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=1;exitY=0.8757961783;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;endArrow=blockThin;endFill=1;endSize=9;">
+          <mxGeometry relative="1" x="0.496343" as="geometry">
+            <Array as="points">
+              <mxPoint x="314.0" y="405.0" />
+              <mxPoint x="314.0" y="542.0" />
+            </Array>
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="search-index" parent="local" value="Поиск,&#10;идентификаторы" edge="1" source="search" target="index" style="fontFamily=DejaVu Sans,sans-serif;fontColor=#000000;fontStyle=0;html=0;whiteSpace=nowrap;shadow=0;fontSize=17;edgeStyle=segmentEdgeStyle;orthogonal=1;rounded=0;strokeColor=#000000;strokeWidth=1.6;labelBackgroundColor=none;exitX=0;exitY=0.8757961783;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;startArrow=blockThin;startFill=1;startSize=8;endArrow=blockThin;endFill=1;endSize=8;">
+          <mxGeometry relative="1" x="0.442864" as="geometry">
+            <Array as="points">
+              <mxPoint x="951.0" y="405.0" />
+              <mxPoint x="951.0" y="542.0" />
+            </Array>
+            <mxPoint x="0" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
